@@ -1,5 +1,3 @@
-# Inventory Program
-
 item_names = []    # List 
 item_prices = {}   # Dict
 
